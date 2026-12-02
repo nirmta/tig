@@ -42,9 +42,14 @@ TIG makes multi-account Git management invisible and frictionless:
 ### Installation
 
 ```bash
-# macOS (Homebrew Tap)
-brew tap nirmta/tig
-brew install tig
+# macOS (Binary)
+ARCH=$(uname -m)
+curl -LO "https://github.com/nirmta/tig/releases/latest/download/tig_Darwin_${ARCH}.tar.gz"
+tar -xzf "tig_Darwin_${ARCH}.tar.gz" tig
+sudo mkdir -p /usr/local/bin
+sudo mv tig /usr/local/bin/tig
+sudo chmod +x /usr/local/bin/tig
+rm "tig_Darwin_${ARCH}.tar.gz"
 
 # Linux (Debian / Ubuntu)
 wget https://github.com/nirmta/tig/releases/latest/download/tig_linux_amd64.deb
@@ -78,7 +83,7 @@ Visit the official documentation site for complete command references, flags, ar
 
 👉 **[https://tig-doc-nine.vercel.app/](https://tig-doc-nine.vercel.app/)**
 
-- **[Installation Guide](https://tig-doc-nine.vercel.app/installation/)**: Homebrew, `.deb` packages, manual binary downloads, and shell PATH setup.
+- **[Installation Guide](https://tig-doc-nine.vercel.app/installation/)**: Binary downloads, `.deb` packages, Go install, and shell PATH setup.
 - **[User Commands](https://tig-doc-nine.vercel.app/commands/user/)**: Identity registration, profile switching, SSH key generation, and config inspection.
 - **[Repository Commands](https://tig-doc-nine.vercel.app/commands/repository/)**: Registering repositories, smart origin transformation, listing, and batch cloning.
 - **[Backup & Disaster Recovery](https://tig-doc-nine.vercel.app/commands/backup_restore/)**: Machine migration, configuration export, and atomic restoration.

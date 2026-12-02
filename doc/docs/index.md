@@ -45,10 +45,15 @@ sudo apt install -y openssh-client git
 brew install git openssh
 ```
 
-### macOS (Homebrew Tap)
+### macOS (Binary)
 ```bash
-brew tap nirmta/tig
-brew install tig
+ARCH=$(uname -m)
+curl -LO "https://github.com/nirmta/tig/releases/latest/download/tig_Darwin_${ARCH}.tar.gz"
+tar -xzf "tig_Darwin_${ARCH}.tar.gz" tig
+sudo mkdir -p /usr/local/bin
+sudo mv tig /usr/local/bin/tig
+sudo chmod +x /usr/local/bin/tig
+rm "tig_Darwin_${ARCH}.tar.gz"
 ```
 
 ### Linux (Debian / Ubuntu `.deb`)
