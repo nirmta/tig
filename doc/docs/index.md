@@ -45,11 +45,16 @@ sudo apt install -y openssh-client git
 brew install git openssh
 ```
 
-### Install with Official Script
+### macOS (Homebrew Tap)
 ```bash
-wget https://github.com/nirmta/tig/releases/download/v4.0.0-rc.5/install.sh
-chmod +x install.sh
-sudo ./install.sh
+brew tap nirmta/tig
+brew install tig
+```
+
+### Linux (Debian / Ubuntu `.deb`)
+```bash
+wget https://github.com/nirmta/tig/releases/latest/download/tig_linux_amd64.deb
+sudo dpkg -i tig_linux_amd64.deb
 ```
 
 ### Or Install via Go
@@ -57,7 +62,7 @@ sudo ./install.sh
 go install github.com/nirmta/tig@latest
 ```
 
-*For complete installation instructions, see the [Installation Guide](installation.md).*
+*For complete installation instructions (including manual binary downloads and PATH setup), see the [Installation Guide](installation.md).*
 
 ---
 
