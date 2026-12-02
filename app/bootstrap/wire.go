@@ -19,7 +19,7 @@ import (
 	urfave "github.com/urfave/cli/v2"
 )
 
-var Version = "dev"
+var Version = "v4.0.0"
 
 type Workspace struct {
 	FsService   *services.FsService
