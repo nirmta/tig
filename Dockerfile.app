@@ -49,7 +49,8 @@ WORKDIR /app
 
 RUN apk update && \
     apk upgrade && \
-    apk add --no-cache git openssh-client
+    apk add --no-cache git openssh-client && \
+    git config --global --add safe.directory /app
 
 RUN go install github.com/goreleaser/goreleaser/v2@v2.17.1
 

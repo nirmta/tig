@@ -37,6 +37,10 @@ services:
       target: release
     container_name: tig-app-release
     working_dir: /app
+    environment:
+      - GITHUB_TOKEN=${GITHUB_TOKEN}
+    volumes:
+      - .:/app
   
   # doc
   doc-dev:
