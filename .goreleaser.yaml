@@ -37,18 +37,6 @@ changelog:
       - "^docs:"
       - "^test:"
 
-homebrew_casks:
-  - name: tig
-    homepage: "https://github.com/nirmta/tig"
-    description: "user git credentials manager"
-
-    repository:
-      owner: nirmta
-      name: homebrew-tig
-
-    binaries:
-      - tig
-
 nfpms:
   - id: tig
     package_name: tig
